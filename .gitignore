@@ -1,0 +1,12 @@
+# Visual Studio
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.vs/
+*.csproj.user
+
+# Windows
+Thumbs.db
+Desktop.ini
