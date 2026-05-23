@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\EnergoVentApp\bin\Debug\EnergoVentApp.exe.config
+C:\Users\User\source\repos\EnergoVentApp\bin\Debug\EnergoVentApp.exe
+C:\Users\User\source\repos\EnergoVentApp\bin\Debug\EnergoVentApp.pdb
+C:\Users\User\source\repos\EnergoVentApp\obj\Debug\EnergoVentApp.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\EnergoVentApp\obj\Debug\EnergoVentApp.Properties.Resources.resources
+C:\Users\User\source\repos\EnergoVentApp\obj\Debug\EnergoVentApp.csproj.GenerateResource.cache
+C:\Users\User\source\repos\EnergoVentApp\obj\Debug\EnergoVentApp.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\EnergoVentApp\obj\Debug\EnergoVentApp.exe
+C:\Users\User\source\repos\EnergoVentApp\obj\Debug\EnergoVentApp.pdb
+C:\Users\User\source\repos\EnergoVentApp\obj\Debug\EnergoVentApp.exe.config
+C:\Users\User\source\repos\EnergoVentApp\obj\Debug\EnergoVentApp.FormAdd.resources
+C:\Users\User\source\repos\EnergoVentApp\obj\Debug\EnergoVentApp.FormEdit.resources
+C:\Users\User\source\repos\EnergoVentApp\obj\Debug\EnergoVentApp.MainForm.resources
+C:\Users\User\source\repos\EnergoVentApp\obj\Debug\EnergoVentApp.LoginForm.resources
